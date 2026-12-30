@@ -1,0 +1,275 @@
+{
+  "status" : "complete",
+  "suite_id" : "9d66a003fb20edb92eacae22794cd61c19d76557f02c781336753c00485e5e09",
+  "pass_rate" : 0.7143,
+  "total" : 14,
+  "valid" : 14,
+  "judge_failed" : 0,
+  "passed" : 10,
+  "avg_scores" : {
+    "macro_f1" : 0.3333,
+    "dialog_overall" : 0.8833,
+    "intent_accuracy" : 0.5
+  },
+  "per_class" : {
+    "request" : {
+      "recall" : 1.0,
+      "precision" : 1.0,
+      "f1" : 1.0
+    },
+    "technical_crash" : {
+      "recall" : 0.0,
+      "precision" : 0.0,
+      "f1" : 0.0
+    },
+    "technical" : {
+      "recall" : 0.0,
+      "precision" : 0.0,
+      "f1" : 0.0
+    },
+    "complaint" : {
+      "recall" : 1.0,
+      "precision" : 1.0,
+      "f1" : 1.0
+    },
+    "escalation" : {
+      "recall" : 0.0,
+      "precision" : 0.0,
+      "f1" : 0.0
+    },
+    "greeting" : {
+      "recall" : 1.0,
+      "precision" : 1.0,
+      "f1" : 1.0
+    },
+    "query" : {
+      "recall" : 0.0,
+      "precision" : 0.0,
+      "f1" : 0.0
+    },
+    "logistics" : {
+      "recall" : 0.0,
+      "precision" : 0.0,
+      "f1" : 0.0
+    },
+    "payment_issue" : {
+      "recall" : 0.0,
+      "precision" : 0.0,
+      "f1" : 0.0
+    },
+    "account" : {
+      "recall" : 1.0,
+      "precision" : 1.0,
+      "f1" : 1.0
+    },
+    "human_handoff" : {
+      "recall" : 0.0,
+      "precision" : 0.0,
+      "f1" : 0.0
+    },
+    "billing" : {
+      "recall" : 0.0,
+      "precision" : 0.0,
+      "f1" : 0.0
+    }
+  },
+  "regressions" : [ ],
+  "recommendations" : [ "补充低准确率意图类别的样本和 Few-shot 示例" ],
+  "results" : [ {
+    "metadata" : {
+      "predicted" : "logistics",
+      "message" : "我的订单什么时候到？",
+      "expected" : "query"
+    },
+    "scores" : {
+      "accuracy" : 0.0
+    },
+    "passed" : false,
+    "test_id" : "intent_0"
+  }, {
+    "metadata" : {
+      "predicted" : "request",
+      "message" : "帮我取消订单",
+      "expected" : "request"
+    },
+    "scores" : {
+      "accuracy" : 1.0
+    },
+    "passed" : true,
+    "test_id" : "intent_1"
+  }, {
+    "metadata" : {
+      "predicted" : "complaint",
+      "message" : "你们服务太差了！",
+      "expected" : "complaint"
+    },
+    "scores" : {
+      "accuracy" : 1.0
+    },
+    "passed" : true,
+    "test_id" : "intent_2"
+  }, {
+    "metadata" : {
+      "predicted" : "technical_crash",
+      "message" : "应用一直报500错误",
+      "expected" : "technical"
+    },
+    "scores" : {
+      "accuracy" : 0.0
+    },
+    "passed" : false,
+    "test_id" : "intent_3"
+  }, {
+    "metadata" : {
+      "predicted" : "payment_issue",
+      "message" : "为什么扣了两次款？",
+      "expected" : "billing"
+    },
+    "scores" : {
+      "accuracy" : 0.0
+    },
+    "passed" : false,
+    "test_id" : "intent_4"
+  }, {
+    "metadata" : {
+      "predicted" : "human_handoff",
+      "message" : "我要投诉，转人工！",
+      "expected" : "escalation"
+    },
+    "scores" : {
+      "accuracy" : 0.0
+    },
+    "passed" : false,
+    "test_id" : "intent_5"
+  }, {
+    "metadata" : {
+      "predicted" : "greeting",
+      "message" : "你好",
+      "expected" : "greeting"
+    },
+    "scores" : {
+      "accuracy" : 1.0
+    },
+    "passed" : true,
+    "test_id" : "intent_6"
+  }, {
+    "metadata" : {
+      "predicted" : "account",
+      "message" : "修改我的邮箱地址",
+      "expected" : "account"
+    },
+    "scores" : {
+      "accuracy" : 1.0
+    },
+    "passed" : true,
+    "test_id" : "intent_7"
+  }, {
+    "metadata" : {
+      "question" : "我的订单 #12345 还没到，已经超时了",
+      "judge_error" : "",
+      "judge_failed" : false,
+      "agent_type" : "general",
+      "checks" : { },
+      "response" : "很抱歉让你久等了。关于订单 #12345 超时未送达，我先说明一下目前的情况：\n\n**我这边无法直接查询你的订单实时物流状态**，所以不能确认它具体卡在哪个环节，也不会凭空给你一个“已处理”的结论。\n\n**参考的配送时效标准：**\n- 标准配送：3-5 个工作日\n- 加急配送：1-2 个工作日\n- 同城配送：当日达或次日达\n\n物流信息一般在发货后 24 小时内更新。\n\n**建议你按以下步骤确认：**\n1. 在「我的订单」中查看 #12345 当前状态（待支付 / 已支付 / 已发货 / 运输中 / 已签收 / 已完成）。\n2. 如果状态是「已发货」或「运输中」，点开物流详情看最新节点时间。\n3. 如果物流信息超过 24 小时没有更新，或状态长期停在「已支付」，这属于异常，需要人工核实。\n\n**为了帮你转接处理，请补充：**\n- 下单时间\n- 选择的配送方式（标准 / 加急 / 同城）\n- 当前订单状态和最后一条物流更新时间\n\n有了这些信息，我可以帮你判断是否确实超时，并转给订单售后人工跟进。另外，如果最终确认是配送方原因导致的超时，你也可以一并说明期望的处理方式（继续等待 / 取消订单 / 其他），方便人工一次性处理。"
+    },
+    "scores" : {
+      "helpfulness" : 0.85,
+      "accuracy" : 0.9,
+      "overall" : 0.875,
+      "relevance" : 0.9,
+      "completeness" : 0.85
+    },
+    "passed" : true,
+    "test_id" : "dialog_8"
+  }, {
+    "metadata" : {
+      "question" : "应用登录一直报错 401",
+      "judge_error" : "",
+      "judge_failed" : false,
+      "agent_type" : "technical",
+      "checks" : { },
+      "response" : "我先确认一下你的情况，401 是认证类错误，排查方向比较明确。\n\n**先确认三点：**\n\n1. **报错位置**：是网页端、App 端，还是服务端调用接口时报 401？401 出现在登录请求本身，还是登录成功后调用其他接口时报的？\n2. **错误详情**：响应体里有没有具体提示，比如 `invalid_token`、`token expired`、`unauthorized`、`invalid_client` 之类？如果有 `request_id` 也请一并提供。\n3. **影响范围**：只有你一个账号这样，还是同事/其他用户也这样？是今天突然开始，还是刚改过配置、升级过版本、换过域名或密钥？\n\n**初步排查方向（按可能性排序）：**\n\n- **登录请求本身返回 401**：多为账号凭证问题或客户端认证配置问题。请确认账号密码是否正确、账号是否被锁定、是否开启了二次验证；如果是第三方登录（如企业 SSO），检查授权回调地址是否与后台登记一致。\n- **登录成功但后续接口 401**：典型是 Token 问题。检查 Token 是否已过期、请求头是否按 `Authorization: Bearer <token>` 格式携带、前后端使用的环境（测试/生产）是否一致、API Key 是否对应正确的环境。\n- **服务端/脚本调用 401**：重点检查签名方式、时间戳是否在允许偏差内、API Key 是否有效且未过期、请求的接口是否已开通。\n\n**需要你补充的信息：**\n\n- 401 响应体原文（可脱敏，密钥只保留前后几位）\n- 请求的接口路径和发生时间\n- 客户端/服务端版本号\n- 最近是否有配置或版本变更\n\n请先把上面三点确认结果发我，我再帮你缩小到具体环节。如果这是生产环境、多名用户同时无法登录，建议直接转二线技术处理，同时保留最近一次失败请求的 `request_id` 和时间点。"
+    },
+    "scores" : {
+      "helpfulness" : 0.9,
+      "accuracy" : 0.9,
+      "overall" : 0.9,
+      "relevance" : 0.95,
+      "completeness" : 0.85
+    },
+    "passed" : true,
+    "test_id" : "dialog_9"
+  }, {
+    "metadata" : {
+      "question" : "为什么这个月多扣了 50 块钱？",
+      "judge_error" : "",
+      "judge_failed" : false,
+      "agent_type" : "billing",
+      "checks" : { },
+      "response" : "我查了知识库，但需要先说明一个关键情况：\n\n**目前我无法直接定位这 50 元的具体扣费原因**，因为：\n\n1. **缺少订单号** —— 您的问题里没有提供订单号，我无法调取具体账单明细。\n2. **知识库中没有\"多扣费/重复扣费\"的专项政策** —— 检索到的只有会员积分、配送说明、订单查询、退款政策等通用内容，没有针对\"账单金额异常\"的判定规则。\n\n## 常见的 50 元扣费可能来源（供您自查）\n\n- **订阅/会员自动续费**：月度订阅到期自动扣款\n- **运费**：未满 99 元时收取的配送费\n- **积分抵扣失效或调整**\n- **价格变动**：商品调价或优惠券过期后按原价结算\n\n## 建议您提供以下信息，我才能进一步核查\n\n- **订单号**（最关键）\n- 扣费发生的**日期**\n- 扣费渠道（微信/支付宝/银行卡/信用卡）\n\n## 关于退款\n\n如果您确认是异常扣费并希望申请退款，需要说明：**实际退款操作需人工审核**，我无法直接为您执行退款或修改订单。您可提供订单号后，我协助您整理材料并转交人工审核。\n\n请把订单号发给我，我再帮您查具体明细。"
+    },
+    "scores" : {
+      "helpfulness" : 0.8,
+      "accuracy" : 0.9,
+      "overall" : 0.825,
+      "relevance" : 0.85,
+      "completeness" : 0.75
+    },
+    "passed" : true,
+    "test_id" : "dialog_10"
+  }, {
+    "metadata" : {
+      "question" : "你好，我想退款",
+      "judge_error" : "",
+      "judge_failed" : false,
+      "agent_type" : "billing",
+      "checks" : { },
+      "response" : "您好，我来帮您处理退款。为了准确核实，需要先了解一些信息：\n\n**需要核验的信息**\n1. 订单号或交易号\n2. 支付时间\n3. 支付渠道（微信 / 支付宝 / 银行卡 / 企业转账 / 余额）\n4. 扣款金额和币种\n5. 是否使用过优惠券或余额抵扣\n6. 退款原因（例如重复购买、服务未使用、对扣款有异议等）\n\n**当前说明**\n目前还没有您的订单信息，我暂时无法判断这笔订单是否符合退款条件，也无法预估退款金额和到账时间。退款金额以实际支付金额和平台规则为准，不是订单原价。\n\n**下一步处理**\n请您提供上述信息（订单号最关键），我会先帮您核实订单状态和支付记录，再说明可走的退款路径。如果涉及已使用服务、虚拟商品、活动价订单或部分退款，通常需要人工审核后才能确认结果。\n\n另外提醒：请不要提供支付密码、短信验证码或完整银行卡号，这些信息我们不会索要。"
+    },
+    "scores" : {
+      "helpfulness" : 0.9,
+      "accuracy" : 0.9,
+      "overall" : 0.9,
+      "relevance" : 0.95,
+      "completeness" : 0.85
+    },
+    "passed" : true,
+    "test_id" : "dialog_11"
+  }, {
+    "metadata" : {
+      "question" : "订单号是 #12345",
+      "judge_error" : "",
+      "judge_failed" : false,
+      "agent_type" : "billing",
+      "checks" : { },
+      "response" : "已收到订单号 **#12345**。我先说明一下目前的情况：\n\n**关于订单查询**\n知识库中的订单查询说明只覆盖了订单状态的定义（待支付、已支付、已发货、运输中、已签收、已完成），我这边**没有接入实时订单系统**，无法直接调出 #12345 的实际状态、支付时间和金额。所以需要您补充确认。\n\n**退款政策（已核实）**\n- 购买后 **7 天内**可申请无理由退款\n- 提交申请后，系统 **1–3 个工作日**审核\n- 审核通过后，款项 **5–7 个工作日**退回原支付账户\n- 若商品**已发货**，需先完成退货流程\n\n**需要您确认的几点**\n1. 这笔订单的**下单/支付日期**（判断是否在 7 天内）\n2. 订单**当前状态**（是否已发货）\n3. **支付渠道**和**实付金额**\n4. 是否使用过优惠券或余额抵扣\n5. 退款原因\n\n**重要提示**\n退款属于实际资金操作，需要**人工审核**后才能确认是否通过及最终退款金额。我无法直接为您执行退款或修改订单。请您提供上述信息，我会帮您梳理清楚可走的路径和需要准备的材料。\n\n另外，请不要提供支付密码、短信验证码或完整银行卡号。"
+    },
+    "scores" : {
+      "helpfulness" : 0.9,
+      "accuracy" : 0.95,
+      "overall" : 0.9,
+      "relevance" : 0.9,
+      "completeness" : 0.85
+    },
+    "passed" : true,
+    "test_id" : "dialog_12"
+  }, {
+    "metadata" : {
+      "question" : "退款多久能到账？",
+      "judge_error" : "",
+      "judge_failed" : false,
+      "agent_type" : "billing",
+      "checks" : { },
+      "response" : "关于退款到账时间，根据已核实的退款政策：\n\n**退款时效**\n- 提交申请后，系统 **1–3 个工作日**审核\n- 审核通过后，款项 **5–7 个工作日**退回原支付账户\n\n**需要注意的边界**\n1. 以上是**通常**时效，实际到账以支付渠道处理为准。不同渠道（微信、支付宝、银行卡）入账速度会有差异。\n2. 这个时效的前提是**审核通过**。订单 #12345 是否符合退款条件、退款金额多少，目前还没有核验，我无法确认这笔退款一定会通过。\n3. 如果订单**已发货**，需要先完成退货流程，退货签收后才进入退款环节，整体时间会相应延长。\n4. 退款金额以**实际支付金额**为准，不是订单原价；如果用了优惠券或余额抵扣，退回规则可能不同。\n\n**下一步**\n如果您已经提交了退款申请，可以告诉我申请时间，我帮您对照审核进度。如果显示\"退款成功\"但账户没收到，建议先查原支付账户的入账记录和支付渠道通知；超过上述时效仍未到账，可以转人工核实退款流水号。\n\n另外，实际退款操作需要人工审核，我这边无法直接查询或执行。"
+    },
+    "scores" : {
+      "helpfulness" : 0.9,
+      "accuracy" : 0.9,
+      "overall" : 0.9,
+      "relevance" : 0.95,
+      "completeness" : 0.85
+    },
+    "passed" : true,
+    "test_id" : "dialog_13"
+  } ]
+}
